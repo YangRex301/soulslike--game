@@ -1,0 +1,4 @@
+# 魂系游戏 - 备份忽略文件
+__pycache__/
+*.pyc
+.DS_Store
