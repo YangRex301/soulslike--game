@@ -2,7 +2,7 @@
 
 > Ember Knight — 2D 俯视像素风魂系 HTML5 游戏
 
-一个用纯 HTML5 Canvas + JavaScript 手写的魂系（Soulslike）小游戏。程序化生成四层迷宫，每层有独特的敌人和 Boss，经典魂系机制：死亡掉魂、篝火升级、翻滚无敌帧。
+一个用纯 HTML5 Canvas + JavaScript 手写的魂系（Soulslike）小游戏。程序化生成五层迷宫，每层有独特的敌人和 Boss，经典魂系机制：死亡掉魂、篝火升级、翻滚无敌帧。
 
 ---
 
@@ -106,7 +106,7 @@ python3 -m http.server 8080
 
 ## 开发历程
 
-本项目通过 **vibe coding** 方式开发——用自然语言描述需求，由 AI Agent (Hermes) 辅助编写代码。从最初的移动系统迭代了 6 轮以上，逐步加入战斗、敌人 AI、Boss 战、篝火升级等魂系核心机制。
+本项目通过 **vibe coding** 方式开发——用自然语言描述需求，由 AI Agent (Hermes) 辅助编写代码。从最初的移动系统迭代了 6 轮以上，逐步加入战斗、敌人 AI、Boss 战、篝火升级、装备系统等魂系核心机制。
 
 ---
 
